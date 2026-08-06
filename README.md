@@ -6,9 +6,9 @@
 ╚════════════════════════════════════════════╝
 ```
 
-<img align="right" width="180" src="assets/rawaki-pixelart.png" alt="RaWa-KI Pixel-Art Portrait">
-
 # Moin! 👋
+
+<img align="right" width="180" src="assets/rawaki-pixelart.png" alt="RaWa-KI Pixel-Art Portrait">
 
 Ich bin Ramona – auf GitHub als RaWaKi unterwegs. Local-first Bastlerin aus Niedersachsen, die kleine Desktop-Tools baut. Konfigurationen, Daten und Verläufe bleiben dabei bei dir auf dem eigenen Rechner.
 
