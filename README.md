@@ -13,7 +13,7 @@
 Ich bin Ramona – auf GitHub als RaWaKi unterwegs. Local-first Bastlerin aus Niedersachsen, die kleine Desktop-Tools baut. Konfigurationen, Daten und Verläufe bleiben dabei bei dir auf dem eigenen Rechner.
 
 <details>
-   <summary>📼 Die lange Version</summary>summary>
+   <summary>📼 Die lange Version für vieltextleser</summary>
 <br>
 
 Angefangen hats mit einem C64 vor gut 38 Jahren – allerdings weniger
