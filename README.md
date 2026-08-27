@@ -63,5 +63,5 @@ Deine KI-Konfiguration an einem Ort: sehen, verstehen, sicher ändern –
 und Tokenfresser finden, bevor sie teuer werden. 100 % lokal, backup-first.
 
 ---
-*🇩🇪 Deutsch first, English included in every repo.*</summary>
+*Deutschsprachig, English included in every repo.*</summary>
 </details>
