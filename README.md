@@ -46,7 +46,7 @@ Feedback zu bekommen, da ich dich nicht auslesen und studieren kann ;-)
 
 ## 🛠️ Projekte
 
-### 🗳️ [AgentRoundtable](https://github.com/RaWa-KI/AgentRoundtable)
+### 🗳️ [RaWaART](https://rawasoftware.de/)
 
 ![License](https://img.shields.io/github/license/RaWa-KI/AgentRoundtable) ![Top Language](https://img.shields.io/github/languages/top/RaWa-KI/AgentRoundtable)
 
