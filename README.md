@@ -11,7 +11,6 @@
 <img align="right" width="180" src="assets/rawaki-pixelart.png" alt="RaWa-KI Pixel-Art Portrait">
 
 Ich bin Ramona – auf GitHub als RaWaKi unterwegs. Local-first Bastlerin aus Niedersachsen, die kleine Desktop-Tools baut. Studentin Cybersecurity B.SC. 
-Konfigurationen, Daten und Verläufe bleiben dabei bei dir auf dem eigenen Rechner.
 
 <details>
    <summary>📼 Die lange Version für Vieltextleser</summary>
